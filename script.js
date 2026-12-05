@@ -195,6 +195,8 @@
     const tryPlay = () => { const p = video.play(); if (p && p.catch) p.catch(() => {}); };
     tryPlay();
     document.addEventListener('touchstart', tryPlay, { once: true, passive: true });
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && window.scrollY < window.innerHeight) tryPlay(); });
+    video.addEventListener('canplay', () => { if (!document.hidden && window.scrollY < window.innerHeight) tryPlay(); }, { once: true });
   }
   if (media && hero) {
     let ticking = false;
