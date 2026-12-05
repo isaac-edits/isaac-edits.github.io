@@ -7,7 +7,15 @@
 <meta name="description" content="Portfólio de Isaac David: edição de vídeo, color grading, motion graphics e edição com IA para marcas e criadores.">
 <meta property="og:title" content="isaacEdits · Editor de vídeo">
 <meta property="og:description" content="Edição, color grading e motion graphics para marcas e criadores.">
-<meta property="og:image" content="img/ig-DeCkm9Dh_qw.webp">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://isaac-edits.github.io/">
+<meta property="og:image" content="https://isaac-edits.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#05070f">
 <link rel="preload" href="fonts/sora-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
@@ -16,9 +24,10 @@
 <div class="bg"></div>
 
 <header class="nav">
-  <a href="#topo" class="brand"><span class="brand-mark">iE</span><span>isaac<b>Edits</b></span></a>
+  <a href="#topo" class="brand"><img class="brand-mark" src="img/isaac.webp" alt="Isaac David" width="34" height="34"><span>isaac<b>Edits</b></span></a>
   <nav class="nav-links" id="navLinks">
     <a href="#trabalhos">Trabalhos</a>
+    <a href="#ia">Edição com IA</a>
     <a href="#sobre">Sobre</a>
     <a href="#contato">Contato</a>
     <a class="btn btn-primary" href="https://wa.me/5548999104274?text=Oi%20Isaac!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Vamos conversar</a>
@@ -27,32 +36,32 @@
 </header>
 
 <main id="topo">
-  <section class="hero">
-    <div class="float f1" data-work="ig:DeCkm9Dh_qw:h"><img src="img/ig-DeCkm9Dh_qw.webp" alt="Dia cinza em Florianópolis"></div>
-    <div class="float f2" data-work="ig:DgTQs26BzUI:v"><img src="img/ig-DgTQs26BzUI.webp" alt="Reel com IA"></div>
-    <div class="float f3" data-work="ig:DdxsZ_LByCi:v"><img src="img/ig-DdxsZ_LByCi.webp" alt="Color grading antes e depois"></div>
-    <div class="float f4" data-work="ig:DeUPVwJpK_V:h"><img src="img/ig-DeUPVwJpK_V.webp" alt="Pôr do sol cinematográfico"></div>
+  <section class="hero" id="hero">
+    <div class="hero-media" id="heroMedia" aria-hidden="true">
+      <video id="heroVideo" muted loop playsinline preload="auto"></video>
+      <div class="hero-shade"></div>
+    </div>
 
     <div class="hero-inner">
-      <span class="eyebrow reveal">Editor de vídeo &amp; Filmmaker</span>
-      <div class="title-row reveal">
-        <span class="chip">Cc</span>
-        <h1>isaac<em>Edits</em></h1>
-        <span class="chip violet">AI</span>
+      <span class="eyebrow intro" style="--d:.2s">Editor de vídeo &amp; Filmmaker</span>
+      <div class="title-row">
+        <span class="chip intro" style="--d:1.6s">Cc</span>
+        <h1 id="heroTitle" aria-label="isaacEdits"><span class="w1">isaac</span><span class="w2">Edits</span></h1>
+        <span class="chip violet intro" style="--d:1.6s">AI</span>
       </div>
-      <p class="lead reveal">Edição, <b>color grading</b> e <b>motion graphics</b> que prendem a atenção nos primeiros 3 segundos — para marcas e criadores.</p>
-      <div class="hero-cta reveal">
+      <p class="lead intro" style="--d:1.5s">Edição, <b>color grading</b> e <b>motion graphics</b> que prendem a atenção nos primeiros 3 segundos — para marcas e criadores.</p>
+      <div class="hero-cta intro" style="--d:1.8s">
         <a href="#trabalhos" class="btn btn-primary">Ver trabalhos</a>
         <a href="#contato" class="btn btn-ghost">Contato</a>
       </div>
     </div>
-    <a href="#numeros" class="scroll-hint" aria-label="Rolar">↓</a>
+    <a href="#numeros" class="scroll-hint intro" style="--d:2.2s" aria-label="Rolar">↓</a>
   </section>
 
   <div class="stats reveal" id="numeros">
+    <div class="stat"><strong>1,5 mi</strong><span>views num vídeo editado para cliente</span></div>
     <div class="stat"><strong>34 mil</strong><span>views num corte para cliente</span></div>
     <div class="stat"><strong>32 mil</strong><span>views num Short autoral</span></div>
-    <div class="stat"><strong>12,7 mil</strong><span>views num episódio de podcast</span></div>
     <div class="stat"><strong>+50</strong><span>vídeos publicados</span></div>
   </div>
 
@@ -62,6 +71,24 @@
       <span>Edição para Reels &amp; Shorts</span><span>Color Grading</span><span>Motion Graphics</span><span>Edição com IA</span><span>Cortes de Podcast</span><span>Storytelling</span><span>Vídeos para Marcas</span>
     </div>
   </div>
+
+  <section id="ia">
+    <div class="wrap">
+      <div class="ia-head reveal">
+        <div>
+          <span class="eyebrow">Destaque</span>
+          <h2>Edição com <em>IA</em></h2>
+          <p>De uma gravação simples a uma produção com cara de estúdio. Uso inteligência artificial para criar cenas, recriar referências e animar, sem deixar o vídeo com "cara de IA".</p>
+          <div class="tools"><span>CapCut</span><span>Higgsfield</span><span>Claude</span></div>
+        </div>
+        <div class="strip-nav">
+          <button class="nav-arrow" id="aiPrev" aria-label="Anterior">←</button>
+          <button class="nav-arrow" id="aiNext" aria-label="Próximo">→</button>
+        </div>
+      </div>
+      <div class="strip" id="aiStrip" tabindex="0" aria-label="Edições com IA"></div>
+    </div>
+  </section>
 
   <section id="trabalhos">
     <div class="wrap">
@@ -102,6 +129,7 @@
 
   <section id="sobre">
     <div class="wrap about">
+      <div class="portrait-card reveal"><img src="img/isaac-retrato.webp" alt="Isaac David" width="640" height="800" loading="lazy"><span class="portrait-tag">Isaac David · Filmmaker &amp; Editor</span></div>
       <div class="about-card reveal">
         <h2>Oi, eu sou o <em>Isaac David</em>.</h2>
         <p>Sou filmmaker e editor de vídeo. Crio conteúdo para empresas e marcas pessoais: da captação à edição final, com cor de cinema e movimento que segura quem está rolando o feed.</p>
@@ -145,7 +173,7 @@
   <div class="wrap">
     <div class="foot">
       <div>
-        <a href="#topo" class="brand"><span class="brand-mark">iE</span><span>isaac<b>Edits</b></span></a>
+        <a href="#topo" class="brand"><img class="brand-mark" src="img/isaac.webp" alt="Isaac David" width="34" height="34"><span>isaac<b>Edits</b></span></a>
         <small>Editor de vídeo &amp; Filmmaker</small>
       </div>
       <nav><a href="#topo">Início</a><a href="#trabalhos">Trabalhos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
