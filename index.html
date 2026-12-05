@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>isaacEdits · Editor de vídeo, color grading e motion</title>
+<meta name="description" content="Portfólio de Isaac David: edição de vídeo, color grading, motion graphics e edição com IA para marcas e criadores.">
+<meta property="og:title" content="isaacEdits · Editor de vídeo">
+<meta property="og:description" content="Edição, color grading e motion graphics para marcas e criadores.">
+<meta property="og:image" content="img/ig-DeCkm9Dh_qw.webp">
+<meta name="theme-color" content="#05070f">
+<link rel="preload" href="fonts/sora-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg"></div>
+
+<header class="nav">
+  <a href="#topo" class="brand"><span class="brand-mark">iE</span><span>isaac<b>Edits</b></span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#trabalhos">Trabalhos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+    <a class="btn btn-primary" href="https://wa.me/5548999104274?text=Oi%20Isaac!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Vamos conversar</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="float f1" data-work="ig:DeCkm9Dh_qw:h"><img src="img/ig-DeCkm9Dh_qw.webp" alt="Dia cinza em Florianópolis"></div>
+    <div class="float f2" data-work="ig:DgTQs26BzUI:v"><img src="img/ig-DgTQs26BzUI.webp" alt="Reel com IA"></div>
+    <div class="float f3" data-work="ig:DdxsZ_LByCi:v"><img src="img/ig-DdxsZ_LByCi.webp" alt="Color grading antes e depois"></div>
+    <div class="float f4" data-work="ig:DeUPVwJpK_V:h"><img src="img/ig-DeUPVwJpK_V.webp" alt="Pôr do sol cinematográfico"></div>
+
+    <div class="hero-inner">
+      <span class="eyebrow reveal">Editor de vídeo &amp; Filmmaker</span>
+      <div class="title-row reveal">
+        <span class="chip">Cc</span>
+        <h1>isaac<em>Edits</em></h1>
+        <span class="chip violet">AI</span>
+      </div>
+      <p class="lead reveal">Edição, <b>color grading</b> e <b>motion graphics</b> que prendem a atenção nos primeiros 3 segundos — para marcas e criadores.</p>
+      <div class="hero-cta reveal">
+        <a href="#trabalhos" class="btn btn-primary">Ver trabalhos</a>
+        <a href="#contato" class="btn btn-ghost">Contato</a>
+      </div>
+    </div>
+    <a href="#numeros" class="scroll-hint" aria-label="Rolar">↓</a>
+  </section>
+
+  <div class="stats reveal" id="numeros">
+    <div class="stat"><strong>34 mil</strong><span>views num corte para cliente</span></div>
+    <div class="stat"><strong>32 mil</strong><span>views num Short autoral</span></div>
+    <div class="stat"><strong>12,7 mil</strong><span>views num episódio de podcast</span></div>
+    <div class="stat"><strong>+50</strong><span>vídeos publicados</span></div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Edição para Reels &amp; Shorts</span><span>Color Grading</span><span>Motion Graphics</span><span>Edição com IA</span><span>Cortes de Podcast</span><span>Storytelling</span><span>Vídeos para Marcas</span>
+      <span>Edição para Reels &amp; Shorts</span><span>Color Grading</span><span>Motion Graphics</span><span>Edição com IA</span><span>Cortes de Podcast</span><span>Storytelling</span><span>Vídeos para Marcas</span>
+    </div>
+  </div>
+
+  <section id="trabalhos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Trabalhos</h2>
+        <p>Clique em qualquer vídeo para assistir.</p>
+      </div>
+
+      <div class="clients reveal">
+        <span class="clients-label">Clientes</span>
+        <div class="clients-list" id="clients"></div>
+      </div>
+
+      <div class="filters" id="filters"></div>
+
+      <div class="row" id="rowH">
+        <div class="row-head">
+          <span class="fmt fmt-h" aria-hidden="true"></span>
+          <div><h3>Horizontal <em>16:9</em></h3><p>Podcasts, episódios completos e vídeos cinematográficos</p></div>
+          <span class="count" id="countH"></span>
+        </div>
+        <div class="grid grid-h" id="gridH"></div>
+        <div class="show-more"><button class="btn btn-ghost" id="moreH">Ver mais horizontais</button></div>
+      </div>
+
+      <div class="row" id="rowV">
+        <div class="row-head">
+          <span class="fmt fmt-v" aria-hidden="true"></span>
+          <div><h3>Vertical <em>9:16</em></h3><p>Reels, Shorts, TikTok e cortes de podcast</p></div>
+          <span class="count" id="countV"></span>
+        </div>
+        <div class="grid grid-v" id="gridV"></div>
+        <div class="show-more"><button class="btn btn-ghost" id="moreV">Ver mais verticais</button></div>
+      </div>
+      <p class="more reveal">Mais vídeos no <a href="https://www.instagram.com/isaacmaker_/" target="_blank" rel="noopener">Instagram</a> e no <a href="https://www.youtube.com/@midia_grapichs" target="_blank" rel="noopener">YouTube</a>.</p>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap about">
+      <div class="about-card reveal">
+        <h2>Oi, eu sou o <em>Isaac David</em>.</h2>
+        <p>Sou filmmaker e editor de vídeo. Crio conteúdo para empresas e marcas pessoais: da captação à edição final, com cor de cinema e movimento que segura quem está rolando o feed.</p>
+        <p>Trabalho com edição para Reels, Shorts e TikTok, cortes de podcast, color grading e motion graphics, e uso inteligência artificial para entregar mais rápido sem perder qualidade.</p>
+        <div class="hero-cta" style="justify-content:flex-start;margin-top:26px">
+          <a href="#contato" class="btn btn-primary">Fazer um orçamento</a>
+        </div>
+      </div>
+      <div class="skills">
+        <div class="skill reveal"><div class="ico">✂️</div><h3>Edição &amp; cortes</h3><p>Ritmo, ganchos e retenção para vídeos curtos e longos.</p></div>
+        <div class="skill reveal"><div class="ico">🎨</div><h3>Color grading</h3><p>De S-Log ao look final: cor de cinema até em vídeo de celular.</p></div>
+        <div class="skill reveal"><div class="ico">✦</div><h3>Motion graphics</h3><p>Texto cinético, animações e elementos que explicam e prendem.</p></div>
+        <div class="skill reveal"><div class="ico">⚡</div><h3>Edição com IA</h3><p>Fluxos com IA para criar cenas, efeitos e versões em menos tempo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="wrap">
+      <h2 class="reveal"><span>Vamos criar</span><br>juntos<em>.</em></h2>
+      <p class="reveal">Me conta sobre o seu projeto. Respondo rápido pelo WhatsApp ou por email.</p>
+      <div class="contact-row reveal">
+        <a class="btn btn-primary" href="https://wa.me/5548999104274?text=Oi%20Isaac!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+          WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="mailto:dc2104741@gmail.com?subject=Projeto%20de%20v%C3%ADdeo">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Enviar email
+        </a>
+        <button class="btn btn-ghost copy-mail" id="copyMail" data-mail="dc2104741@gmail.com">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          dc2104741@gmail.com
+        </button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#topo" class="brand"><span class="brand-mark">iE</span><span>isaac<b>Edits</b></span></a>
+        <small>Editor de vídeo &amp; Filmmaker</small>
+      </div>
+      <nav><a href="#topo">Início</a><a href="#trabalhos">Trabalhos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+      <div class="socials">
+        <a href="https://www.instagram.com/isaacmaker_/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://www.youtube.com/@midia_grapichs" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+        <a href="https://wa.me/5548999104274" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8z"/></svg></a>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> isaacEdits · Isaac David. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <button class="modal-close" id="modalClose" aria-label="Fechar">×</button>
+  <div class="modal-box" id="modalBox"></div>
+</div>
+<div class="toast" id="toast">Email copiado!</div>
+
+<script src="works.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
