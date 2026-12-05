@@ -11,12 +11,15 @@
     views:    opcional; ex.: "12,7 mil views"
     dur:      opcional; duração (ex.: "1h36")
     play:     opcional; "v" quando o vídeo horizontal foi postado em pé (o player abre em pé)
+    role:     opcional; o que você fez no trabalho (aparece no card)
+    featured: opcional; número = posição na faixa "Destaques"
+    start:    opcional; segundo em que o vídeo do YouTube começa ao abrir (ex.: 754 = 12min34)
     thumb:    opcional; capa própria em img/ (obrigatória para Instagram e para vídeos horizontais postados em pé)
   A ordem da lista é a ordem no site.
 */
 window.WORKS = [
   /* ---------- EDIÇÃO COM IA ---------- */
-  { platform: "yt", id: "_GHW0Bibei8", format: "v", cat: "ia", ai: true, views: "32 mil views",
+  { platform: "yt", id: "_GHW0Bibei8", featured: 4, format: "v", cat: "ia", ai: true, views: "32 mil views",
     title: "Minha relação com Claude" },
   { platform: "yt", id: "TMrApaIl_QQ", format: "h", play: "v", cat: "ia", ai: true, views: "1,2 mil views", thumb: "img/h-TMrApaIl_QQ.webp",
     title: "Quem está quieto está construindo" },
@@ -34,33 +37,33 @@ window.WORKS = [
     title: "Motion graphic com Claude Codex" },
 
   /* ---------- HORIZONTAL 16:9 ---------- */
-  { platform: "yt", id: "B3BwATqMN3o", format: "h", cat: "conteudo", client: "RBG Escuela", views: "1,5 mi views", dur: "11min",
+  { platform: "yt", id: "B3BwATqMN3o", featured: 1, format: "h", cat: "conteudo", client: "RBG Escuela", role: "Edição completa, motion e thumbnail", views: "1,5 mi views", dur: "11min",
     title: "Domina la magia del montaje" },
-  { platform: "yt", id: "rV0e7IKzyqY", format: "h", cat: "conteudo", client: "RBG Escuela", views: "379 mil views", dur: "15min",
+  { platform: "yt", id: "rV0e7IKzyqY", format: "h", cat: "conteudo", client: "RBG Escuela", role: "Edição completa, motion e thumbnail", views: "379 mil views", dur: "15min",
     title: "Mi única estrategia en Instagram" },
-  { platform: "yt", id: "YYMR0km-U18", format: "h", cat: "conteudo", client: "RBG Escuela", views: "223 mil views", dur: "9min",
+  { platform: "yt", id: "YYMR0km-U18", format: "h", cat: "conteudo", client: "RBG Escuela", role: "Edição completa, motion e thumbnail", views: "223 mil views", dur: "9min",
     title: "La edición ha cambiado: Claude + DaVinci" },
-  { platform: "yt", id: "1o_Bca6Zk3M", format: "h", cat: "podcast", client: "Ads Cast", views: "12,7 mil views", dur: "1h36",
+  { platform: "yt", id: "1o_Bca6Zk3M", featured: 3, format: "h", cat: "podcast", client: "Ads Cast", role: "Edição completa + thumbnail", views: "12,7 mil views", dur: "1h36",
     title: "Ads Cast #115 · O bastidor de uma agência jurídica de 600k/mês" },
-  { platform: "yt", id: "MFCv9I1N280", format: "h", cat: "podcast", client: "Ads Cast", views: "9,5 mil views", dur: "1h27",
+  { platform: "yt", id: "MFCv9I1N280", format: "h", cat: "podcast", client: "Ads Cast", role: "Edição completa + thumbnail", views: "9,5 mil views", dur: "1h27",
     title: "Ads Cast #122 · Como escalar um SaaS até 1M em 12 meses" },
-  { platform: "ig", id: "DeCkm9Dh_qw", format: "h", cat: "cine", views: "16 mil views", thumb: "img/ig-DeCkm9Dh_qw.webp",
+  { platform: "ig", id: "DeCkm9Dh_qw", featured: 5, format: "h", cat: "cine", views: "16 mil views", thumb: "img/ig-DeCkm9Dh_qw.webp",
     title: "Dia cinza em Florianópolis" },
-  { platform: "yt", id: "sCNEhfjKPig", format: "h", cat: "podcast", client: "Ads Cast", views: "4,5 mil views", dur: "32min",
+  { platform: "yt", id: "sCNEhfjKPig", format: "h", cat: "podcast", client: "Ads Cast", role: "Edição completa + thumbnail", views: "4,5 mil views", dur: "32min",
     title: "Ads Cast #110 · Especial de Natal: erros, acertos e IA" },
   { platform: "ig", id: "DeMtgyBh6gs", format: "h", play: "v", cat: "cine", thumb: "img/h-DeMtgyBh6gs.webp",
     title: "Chuva urbana" },
-  { platform: "yt", id: "J3o3l3aJdhg", format: "h", cat: "podcast", client: "Ads Cast", views: "3 mil views", dur: "1h20",
+  { platform: "yt", id: "J3o3l3aJdhg", format: "h", cat: "podcast", client: "Ads Cast", role: "Edição completa + thumbnail", views: "3 mil views", dur: "1h20",
     title: "Ads Cast #133 · Como crescer uma operação de R$ 15 milhões" },
   { platform: "yt", id: "DhiElVtkUko", format: "h", play: "v", cat: "conteudo", views: "1,7 mil views", thumb: "img/h-DhiElVtkUko.webp",
     title: "Kit básico de um videomaker em 2027" },
   { platform: "ig", id: "DeUPVwJpK_V", format: "h", cat: "cine", thumb: "img/ig-DeUPVwJpK_V.webp",
     title: "Sol e calor no meio do caos" },
-  { platform: "yt", id: "BhHEkb77h1U", format: "h", cat: "podcast", client: "Ads Cast", dur: "28min",
+  { platform: "yt", id: "BhHEkb77h1U", format: "h", cat: "podcast", client: "Ads Cast", role: "Edição completa + thumbnail", dur: "28min",
     title: "Ads Cast #154 · Black Friday 2026, API de WhatsApp e lives" },
-  { platform: "yt", id: "q2Vk279zxCk", format: "h", cat: "podcast", client: "Ads Cast", dur: "1h29",
+  { platform: "yt", id: "q2Vk279zxCk", format: "h", cat: "podcast", client: "Ads Cast", role: "Edição completa + thumbnail", dur: "1h29",
     title: "Ads Cast #147 · Vídeo com IA para empresas sem cara de IA" },
-  { platform: "yt", id: "kfKZ2vBefgU", format: "h", cat: "podcast", client: "Ads Cast", dur: "1h27",
+  { platform: "yt", id: "kfKZ2vBefgU", format: "h", cat: "podcast", client: "Ads Cast", role: "Edição completa + thumbnail", dur: "1h27",
     title: "Ads Cast #146 · TikTok Shop: a live que vendeu mais que 1 mês de loja" },
   { platform: "yt", id: "IhzxZZf6j34", format: "h", cat: "conteudo", client: "Marcos Machado", dur: "11min",
     title: "Rotina de uma agência que vende +100 contratos em 1 mês" },
@@ -68,23 +71,23 @@ window.WORKS = [
     title: "Sala de reunião virou estúdio" },
 
   /* ---------- VERTICAL 9:16 ---------- */
-  { platform: "ig", id: "DewU3DBuoIR", format: "v", cat: "podcast", client: "Fernando Quilici", views: "34 mil views", thumb: "img/fq-DewU3DBuoIR.webp",
+  { platform: "ig", id: "DewU3DBuoIR", featured: 2, format: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "34 mil views", thumb: "img/fq-DewU3DBuoIR.webp",
     title: "Como transformar 10 mil em 200 mil reais" },
-  { platform: "ig", id: "DezP1fVpLjM", format: "v", cat: "podcast", client: "Fernando Quilici", views: "27,9 mil views", thumb: "img/fq-DezP1fVpLjM.webp",
+  { platform: "ig", id: "DezP1fVpLjM", featured: 6, format: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "27,9 mil views", thumb: "img/fq-DezP1fVpLjM.webp",
     title: "O CRM não funciona na sua empresa?" },
-  { platform: "ig", id: "DgNTo5iRkQj", format: "v", cat: "podcast", client: "Fernando Quilici", views: "4,7 mil views", thumb: "img/fq-DgNTo5iRkQj.webp",
+  { platform: "ig", id: "DgNTo5iRkQj", format: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "4,7 mil views", thumb: "img/fq-DgNTo5iRkQj.webp",
     title: "O aumento de R$ 50 que me fez pedir demissão" },
   { platform: "ig", id: "DdxsZ_LByCi", format: "v", cat: "color", views: "1,1 mil views", thumb: "img/ig-DdxsZ_LByCi.webp",
     title: "Color grading no iPhone 14: antes e depois" },
-  { platform: "ig", id: "DewrB6upSPd", format: "v", cat: "podcast", client: "Fernando Quilici", views: "3,5 mil views", thumb: "img/fq-DewrB6upSPd.webp",
+  { platform: "ig", id: "DewrB6upSPd", format: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "3,5 mil views", thumb: "img/fq-DewrB6upSPd.webp",
     title: "O novo marketing e a velha propaganda da TV" },
   { platform: "yt", id: "aq-HKWGmHd0", format: "v", cat: "motion", views: "1,5 mil views",
     title: "Por que a animação prende em 3 segundos" },
-  { platform: "ig", id: "Dejsl6Pu1l4", format: "v", cat: "podcast", client: "Fernando Quilici", views: "1,6 mil views", thumb: "img/fq-Dejsl6Pu1l4.webp",
+  { platform: "ig", id: "Dejsl6Pu1l4", format: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "1,6 mil views", thumb: "img/fq-Dejsl6Pu1l4.webp",
     title: "O futuro chegou para mudar o mercado" },
   { platform: "yt", id: "oLM4ZCK8DPQ", format: "v", cat: "motion", views: "1,4 mil views",
     title: "Motion graphic: como eu fiz" },
-  { platform: "ig", id: "De9--Qopadc", format: "v", cat: "podcast", client: "Fernando Quilici", views: "1,5 mil views", thumb: "img/fq-De9--Qopadc.webp",
+  { platform: "ig", id: "De9--Qopadc", format: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "1,5 mil views", thumb: "img/fq-De9--Qopadc.webp",
     title: "O poder da venda emocional" },
   { platform: "ig", id: "Dceg8v2PV8y", format: "v", cat: "color", thumb: "img/ig-Dceg8v2PV8y.webp",
     title: "Color grading S-Log3 → LUT" },
