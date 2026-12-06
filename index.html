@@ -26,6 +26,7 @@
 <header class="nav">
   <a href="#topo" class="brand"><img class="brand-mark" src="img/isaac.webp" alt="Isaac David" width="34" height="34"><span>isaac<b>Edits</b></span></a>
   <nav class="nav-links" id="navLinks">
+    <a href="#showreel" data-i18n="nav.reel">Showreel</a>
     <a href="#trabalhos" data-i18n="nav.works">Trabalhos</a>
     <a href="#ia" data-i18n="nav.ai">Edição com IA</a>
     <a href="#servicos" data-i18n="nav.services">Serviços</a>
@@ -55,7 +56,26 @@
         <a href="#contato" class="btn btn-ghost" data-i18n="hero.cta2">Contato</a>
       </div>
     </div>
-    <a href="#numeros" class="scroll-hint intro" style="--d:2.2s" aria-label="Rolar">↓</a>
+    <a href="#showreel" class="scroll-hint intro" style="--d:2.2s" aria-label="Rolar">↓</a>
+  </section>
+
+  <section id="showreel">
+    <div class="wrap">
+      <div class="ia-head reveal">
+        <div>
+          <span class="eyebrow" data-i18n="sr.eyebrow">Showreel 2026</span>
+          <h2 data-i18n="sr.title">Meu trabalho em <em>47 segundos</em></h2>
+          <p data-i18n="sr.text">Produção, edição, cinema, motion e resultados reais de clientes, num vídeo só.</p>
+        </div>
+      </div>
+      <div class="reel-player reveal" id="reelPlayer">
+        <video id="reelVideo" src="video/showreel-2026.mp4" poster="video/showreel-poster.jpg" preload="none" playsinline></video>
+        <button type="button" class="reel-play" id="reelPlay" aria-label="Assistir showreel"><span class="reel-ico">▶</span><b data-i18n="sr.play">Assistir com som</b></button>
+      </div>
+      <div class="reel-cta reveal">
+        <a class="btn btn-primary wa-link" href="https://wa.me/5548999104274?text=Oi%20Isaac!%20Vi%20seu%20showreel%20e%20quero%20um%20v%C3%ADdeo%20assim." target="_blank" rel="noopener" data-i18n="sr.cta">Quero um vídeo assim</a>
+      </div>
+    </div>
   </section>
 
   <div class="stats reveal" id="numeros">

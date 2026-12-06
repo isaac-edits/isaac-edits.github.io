@@ -174,13 +174,20 @@
     if (heroVid && window.scrollY < window.innerHeight) heroVid.play().catch(() => {});
   }
   const heroVid = document.querySelector('#heroMedia video');
-  function openReel() {
-    box.className = 'modal-box h';
-    box.innerHTML = '<video src="video/showreel-2026.mp4" poster="video/showreel-poster.jpg" controls autoplay playsinline></video>';
+  const reelPlayer = document.getElementById('reelPlayer');
+  const reelVideo = document.getElementById('reelVideo');
+  function playReel() {
+    reelVideo.controls = true;
+    reelVideo.muted = false;
+    reelVideo.play().catch(() => {});
+    reelPlayer.classList.add('playing');
     if (heroVid) heroVid.pause();
-    modal.classList.add('open');
-    document.body.style.overflow = 'hidden';
   }
+  function openReel() {
+    document.getElementById('showreel').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    playReel();
+  }
+  document.getElementById('reelPlay').addEventListener('click', playReel);
   document.addEventListener('click', e => {
     const t = e.target.closest('[data-work]');
     if (t) openWork(t.dataset.work);

@@ -4,6 +4,7 @@
 */
 window.I18N = {
   es: {
+    'nav.reel': 'Showreel',
     'nav.works': 'Trabajos',
     'nav.ai': 'Edición con IA',
     'nav.services': 'Servicios',
@@ -21,6 +22,11 @@ window.I18N = {
     'ft.eyebrow': 'Destacados',
     'ft.title': 'Los más <em>vistos</em>',
     'ft.text': 'Seis trabajos que resumen lo que hago: un video para cliente con más de 1 millón de views, cortes que superaron las 30 mil y cine propio.',
+    'sr.eyebrow': 'Showreel 2026',
+    'sr.title': 'Mi trabajo en <em>47 segundos</em>',
+    'sr.text': 'Producción, edición, cine, motion y resultados reales de clientes, en un solo video.',
+    'sr.play': 'Ver con sonido',
+    'sr.cta': 'Quiero un video así',
     'ia.eyebrow': 'Especialidad',
     'ia.title': 'Edición con <em>IA</em>',
     'ia.text': 'De una grabación simple a una producción con cara de estudio. Uso inteligencia artificial para crear escenas, recrear referencias y animar, sin que el video tenga "cara de IA".',
