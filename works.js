@@ -56,7 +56,7 @@ window.WORKS = [
   { platform: "yt", id: "J3o3l3aJdhg", format: "h", cat: "podcast", client: "Ads Cast", role: "Edição completa + thumbnail", views: "3 mil views", dur: "1h20",
     title: "Ads Cast #133 · Como crescer uma operação de R$ 15 milhões" },
   { platform: "yt", id: "DhiElVtkUko", format: "h", play: "v", cat: "conteudo", views: "1,7 mil views", thumb: "img/h-DhiElVtkUko.webp",
-    title: "Kit básico de um videomaker em 2027" },
+    title: "Kit básico de um videomaker em 2026" },
   { platform: "ig", id: "DeUPVwJpK_V", format: "h", cat: "cine", thumb: "img/ig-DeUPVwJpK_V.webp",
     title: "Sol e calor no meio do caos" },
   { platform: "yt", id: "BhHEkb77h1U", format: "h", cat: "podcast", client: "Ads Cast", role: "Edição completa + thumbnail", dur: "28min",
