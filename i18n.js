@@ -11,6 +11,7 @@ window.I18N = {
     'nav.cta': 'Hablemos',
     'hero.eyebrow': 'Editor de video &amp; Filmmaker',
     'hero.lead': 'Edición, <b>color grading</b> y <b>motion graphics</b> que atrapan la atención en los primeros 3 segundos — para marcas y creadores.',
+    'hero.cta0': '▶ Ver showreel',
     'hero.cta1': 'Ver trabajos',
     'hero.cta2': 'Contacto',
     'st.1': 'views en un video editado para cliente',

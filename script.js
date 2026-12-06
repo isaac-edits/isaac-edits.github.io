@@ -171,10 +171,20 @@
     modal.classList.remove('open');
     box.innerHTML = '';
     document.body.style.overflow = '';
+    if (heroVid && window.scrollY < window.innerHeight) heroVid.play().catch(() => {});
+  }
+  const heroVid = document.querySelector('#heroMedia video');
+  function openReel() {
+    box.className = 'modal-box h';
+    box.innerHTML = '<video src="video/showreel-2026.mp4" poster="video/showreel-poster.jpg" controls autoplay playsinline></video>';
+    if (heroVid) heroVid.pause();
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
   }
   document.addEventListener('click', e => {
     const t = e.target.closest('[data-work]');
     if (t) openWork(t.dataset.work);
+    if (e.target.closest('[data-reel]')) openReel();
   });
   document.getElementById('modalClose').onclick = closeModal;
   modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
