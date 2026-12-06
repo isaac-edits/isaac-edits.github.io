@@ -70,13 +70,14 @@ window.WORKS = [
   { platform: "ig", id: "Dfrtg5atMBQ", format: "h", play: "v", cat: "conteudo", thumb: "img/h-Dfrtg5atMBQ.webp",
     title: "Sala de reunião virou estúdio" },
 
+  { platform: "ig", id: "DgNTo5iRkQj", format: "h", play: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "4,7 mil views", thumb: "img/h-DgNTo5iRkQj.webp",
+    title: "O aumento de R$ 50 que me fez pedir demissão" },
+
   /* ---------- VERTICAL 9:16 ---------- */
   { platform: "ig", id: "DewU3DBuoIR", featured: 2, format: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "34 mil views", thumb: "img/fq-DewU3DBuoIR.webp",
     title: "Como transformar 10 mil em 200 mil reais" },
   { platform: "ig", id: "DezP1fVpLjM", featured: 6, format: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "27,9 mil views", thumb: "img/fq-DezP1fVpLjM.webp",
     title: "O CRM não funciona na sua empresa?" },
-  { platform: "ig", id: "DgNTo5iRkQj", format: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "4,7 mil views", thumb: "img/fq-DgNTo5iRkQj.webp",
-    title: "O aumento de R$ 50 que me fez pedir demissão" },
   { platform: "ig", id: "DdxsZ_LByCi", format: "v", cat: "color", views: "1,1 mil views", thumb: "img/ig-DdxsZ_LByCi.webp",
     title: "Color grading no iPhone 14: antes e depois" },
   { platform: "ig", id: "DewrB6upSPd", format: "v", cat: "podcast", client: "Fernando Quilici", role: "Corte, legendas animadas, motion e cor", views: "3,5 mil views", thumb: "img/fq-DewrB6upSPd.webp",
