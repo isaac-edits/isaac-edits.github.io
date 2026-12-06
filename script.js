@@ -176,6 +176,11 @@
   const heroVid = document.querySelector('#heroMedia video');
   const reelPlayer = document.getElementById('reelPlayer');
   const reelVideo = document.getElementById('reelVideo');
+  // celular ou modo economia de dados: versão 720p (~10 MB em vez de ~29 MB)
+  const saveData = navigator.connection && navigator.connection.saveData;
+  if (reelVideo.dataset.srcMobile && (saveData || window.matchMedia('(max-width: 900px)').matches)) {
+    reelVideo.src = reelVideo.dataset.srcMobile;
+  }
   function playReel() {
     reelVideo.controls = true;
     reelVideo.muted = false;
