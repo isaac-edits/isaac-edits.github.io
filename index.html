@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#05070f">
 <link rel="preload" href="fonts/sora-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 <div class="bg"></div>
@@ -28,6 +28,7 @@
   <nav class="nav-links" id="navLinks">
     <a href="#showreel" data-i18n="nav.reel">Showreel</a>
     <a href="#trabalhos" data-i18n="nav.works">Trabalhos</a>
+    <a href="#beleza" data-i18n="nav.beauty">Nicho beleza</a>
     <a href="#ia" data-i18n="nav.ai">Edição com IA</a>
     <a href="#servicos" data-i18n="nav.services">Serviços</a>
     <a href="#sobre" data-i18n="nav.about">Sobre</a>
@@ -144,6 +145,24 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="beleza">
+    <div class="wrap">
+      <div class="ia-head reveal">
+        <div>
+          <span class="eyebrow" data-i18n="bz.eyebrow">Nicho</span>
+          <h2 data-i18n="bz.title">Criativos para o nicho de <em>beleza</em></h2>
+          <p data-i18n="bz.text">Anúncios e vídeos para profissionais e marcas de estética: gancho forte nos primeiros segundos, antes e depois, legendas e chamada para a ação, pensados para tráfego pago.</p>
+          <div class="tools"><span data-i18n="bz.t1">Ganchos</span><span data-i18n="bz.t2">Antes e depois</span><span data-i18n="bz.t3">Legendas</span><span data-i18n="bz.t4">CTA para anúncio</span></div>
+        </div>
+        <div class="strip-nav">
+          <button class="nav-arrow" data-strip="beautyStrip" data-dir="-1" aria-label="Anterior">←</button>
+          <button class="nav-arrow" data-strip="beautyStrip" data-dir="1" aria-label="Próximo">→</button>
+        </div>
+      </div>
+      <div class="strip" id="beautyStrip" tabindex="0" aria-label="Criativos para o nicho de beleza"></div>
     </div>
   </section>
 
@@ -288,8 +307,8 @@
 </div>
 <div class="toast" id="toast" data-i18n="ct.copied">Email copiado!</div>
 
-<script src="works.js?v=6"></script>
-<script src="i18n.js?v=6"></script>
-<script src="script.js?v=6"></script>
+<script src="works.js?v=7"></script>
+<script src="i18n.js?v=7"></script>
+<script src="script.js?v=7"></script>
 </body>
 </html>

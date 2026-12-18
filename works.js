@@ -1,12 +1,14 @@
 /*
   Lista de trabalhos do portfólio isaacEdits.
   Para adicionar um vídeo novo, copie uma linha e troque os dados:
-    platform: "yt" (YouTube) ou "ig" (Instagram)
+    platform: "yt" (YouTube), "ig" (Instagram) ou "file" (vídeo hospedado no próprio site)
     id:       código do vídeo (youtube.com/watch?v=CODIGO, youtube.com/shorts/CODIGO ou instagram.com/reel/CODIGO)
+    src:      só para "file": caminho do mp4 em video/ (ex.: "video/meu-video.mp4"); a capa vai em thumb
     title:    título que aparece no card
     format:   "h" (horizontal 16:9) ou "v" (vertical 9:16) — define em qual linha o vídeo aparece
     cat:      "podcast" | "color" | "cine" | "motion" | "ia" | "conteudo"
     ai:       true = aparece na seção "Edição com IA" (e não nas linhas de trabalhos)
+    beauty:   true = aparece na seção "Criativos para o nicho de beleza" (e não nas linhas de trabalhos)
     client:   opcional; nome do cliente (selo no card)
     views:    opcional; ex.: "12,7 mil views"
     dur:      opcional; duração (ex.: "1h36")
@@ -18,7 +20,23 @@
   A ordem da lista é a ordem no site.
 */
 window.WORKS = [
+  /* ---------- NICHO DE BELEZA (criativos e promo) ---------- */
+  { platform: "file", id: "beleza-criativo-1", src: "video/beleza-criativo-1.mp4", thumb: "img/beleza-criativo-1.webp", format: "v", cat: "conteudo", beauty: true,
+    client: "Cliente do nicho de estética", role: "Gancho, legendas e CTA", dur: "1min25",
+    title: "Criativo de anúncio: prova de faturamento" },
+  { platform: "file", id: "beleza-criativo-2", src: "video/beleza-criativo-2.mp4", thumb: "img/beleza-criativo-2.webp", format: "v", cat: "conteudo", beauty: true,
+    client: "Cliente do nicho de estética", role: "Gancho, antes e depois e CTA", dur: "1min10",
+    title: "Criativo de anúncio: antes e depois em 45 dias" },
+  { platform: "file", id: "beleza-criativo-3", src: "video/beleza-criativo-3.mp4", thumb: "img/beleza-criativo-3.webp", format: "v", cat: "conteudo", beauty: true,
+    client: "Cliente do nicho de estética", role: "Gancho com dado, motion e CTA", dur: "53s",
+    title: "Criativo de anúncio: gancho com dado de mercado" },
+  { platform: "file", id: "beleza-promo-site", src: "video/beleza-promo-site.mp4", thumb: "img/beleza-promo-site.webp", format: "h", cat: "motion", beauty: true,
+    client: "Cliente do nicho de estética", role: "Motion, narração e música", dur: "44s",
+    title: "Vídeo promo de site: escola de profissões de beleza" },
+
   /* ---------- EDIÇÃO COM IA ---------- */
+  { platform: "file", id: "ia-cena-rio", src: "video/ia-cena-rio.mp4", thumb: "img/ia-cena-rio.webp", format: "v", cat: "ia", ai: true,
+    title: "Cena cinematográfica gerada com IA" },
   { platform: "yt", id: "_GHW0Bibei8", featured: 4, format: "v", cat: "ia", ai: true, views: "32 mil views",
     title: "Minha relação com Claude" },
   { platform: "yt", id: "TMrApaIl_QQ", format: "h", play: "v", cat: "ia", ai: true, views: "1,2 mil views", thumb: "img/h-TMrApaIl_QQ.webp",
@@ -27,8 +45,6 @@ window.WORKS = [
     title: "Vídeo simples → produção profissional" },
   { platform: "ig", id: "Deu2MBvpY4q", format: "v", cat: "ia", ai: true, thumb: "img/ia-Deu2MBvpY4q.webp",
     title: "Recriando um vídeo de referência com Higgsfield" },
-  { platform: "yt", id: "gPaTecKAWT8", format: "h", play: "v", cat: "ia", ai: true, thumb: "img/h-gPaTecKAWT8.webp",
-    title: "Recriei 3 vídeos virais com IA" },
   { platform: "ig", id: "DgLw0skpJFW", format: "v", cat: "ia", ai: true, thumb: "img/ia-DgLw0skpJFW.webp",
     title: "Antes era no After Effects, agora é com IA" },
   { platform: "ig", id: "DfpEPFXh0RC", format: "v", cat: "ia", ai: true, thumb: "img/ia-DfpEPFXh0RC.webp",
@@ -67,6 +83,9 @@ window.WORKS = [
     title: "Ads Cast #146 · TikTok Shop: a live que vendeu mais que 1 mês de loja" },
   { platform: "yt", id: "IhzxZZf6j34", format: "h", cat: "conteudo", client: "Marcos Machado", dur: "11min",
     title: "Rotina de uma agência que vende +100 contratos em 1 mês" },
+  { platform: "file", id: "intro-portfolio", src: "video/intro-portfolio.mp4", thumb: "img/intro-portfolio.webp", format: "h", cat: "motion", dur: "21s",
+    role: "Motion estilo anúncio de SaaS + cena com IA",
+    title: "Intro do portfólio isaacEdits" },
   { platform: "ig", id: "Dfrtg5atMBQ", format: "h", play: "v", cat: "conteudo", thumb: "img/h-Dfrtg5atMBQ.webp",
     title: "Sala de reunião virou estúdio" },
 

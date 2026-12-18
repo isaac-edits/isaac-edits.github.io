@@ -40,7 +40,7 @@
     const th = thumbFor(w);
     const el = document.createElement('article');
     el.className = 'card' + (w.format === 'h' ? ' h' : ' v');
-    el.dataset.work = `${w.platform}:${w.id}:${w.play || w.format}:${w.start || 0}`;
+    el.dataset.work = `${w.platform}:${w.platform === 'file' ? w.src : w.id}:${w.play || w.format}:${w.start || 0}`;
     const role = w.role ? ((t().roles || {})[w.role] || w.role) : '';
     el.innerHTML = `
       <div class="thumb">
@@ -49,7 +49,7 @@
           ${w.client ? `<span class="badge client">${esc(w.client)}</span>` : ''}
           ${w.views ? `<span class="badge">🔥 ${esc(w.views)}</span>` : ''}
         </div>
-        <span class="plat">${w.platform === 'yt' ? ICON_YT : ICON_IG}</span>
+        ${w.platform === 'file' ? '' : `<span class="plat">${w.platform === 'yt' ? ICON_YT : ICON_IG}</span>`}
         ${w.dur ? `<span class="dur">${esc(w.dur)}</span>` : ''}
         <span class="play">${ICON_PLAY}</span>
       </div>
@@ -59,7 +59,7 @@
   }
 
   function render() {
-    const list = window.WORKS.filter(w => !w.ai && (currentCat === 'all' || w.cat === currentCat));
+    const list = window.WORKS.filter(w => !w.ai && !w.beauty && (currentCat === 'all' || w.cat === currentCat));
     const hs = list.filter(w => w.format === 'h');
     const vs = list.filter(w => w.format !== 'h');
     gridH.innerHTML = ''; gridV.innerHTML = '';
@@ -82,6 +82,8 @@
     const ai = document.getElementById('aiStrip');
     if (feat) { feat.innerHTML = ''; window.WORKS.filter(w => w.featured).sort((a, b) => a.featured - b.featured).forEach(w => feat.appendChild(card(w))); }
     if (ai) { ai.innerHTML = ''; window.WORKS.filter(w => w.ai).forEach(w => ai.appendChild(card(w))); }
+    const bz = document.getElementById('beautyStrip');
+    if (bz) { bz.innerHTML = ''; window.WORKS.filter(w => w.beauty).forEach(w => bz.appendChild(card(w))); }
   }
   const stepOf = el => Math.max(260, el.clientWidth * 0.7);
   document.querySelectorAll('[data-strip]').forEach(b => {
@@ -159,7 +161,9 @@
   function openWork(spec) {
     const [platform, id, format, start] = spec.split(':');
     box.className = 'modal-box' + (format === 'h' ? ' h' : '') + (platform === 'ig' ? ' ig' : '');
-    if (platform === 'yt') {
+    if (platform === 'file') {
+      box.innerHTML = `<video src="${id}" controls autoplay playsinline></video>`;
+    } else if (platform === 'yt') {
       box.innerHTML = `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0&playsinline=1${Number(start) > 0 ? '&start=' + Number(start) : ''}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
     } else {
       box.innerHTML = `<iframe src="https://www.instagram.com/reel/${id}/embed/" allow="autoplay; encrypted-media" scrolling="no"></iframe>`;

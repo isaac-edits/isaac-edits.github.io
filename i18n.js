@@ -7,6 +7,14 @@ window.I18N = {
     'nav.reel': 'Showreel',
     'nav.works': 'Trabajos',
     'nav.ai': 'Edición con IA',
+    'nav.beauty': 'Nicho belleza',
+    'bz.eyebrow': 'Nicho',
+    'bz.title': 'Creativos para el nicho de <em>belleza</em>',
+    'bz.text': 'Anuncios y videos para profesionales y marcas de estética: gancho fuerte en los primeros segundos, antes y después, subtítulos y llamada a la acción, pensados para tráfico pago.',
+    'bz.t1': 'Ganchos',
+    'bz.t2': 'Antes y después',
+    'bz.t3': 'Subtítulos',
+    'bz.t4': 'CTA para anuncio',
     'nav.services': 'Servicios',
     'nav.about': 'Sobre mí',
     'nav.cta': 'Hablemos',
@@ -107,7 +115,12 @@ window.I18N = {
       roles: {
         'Edição completa + thumbnail': 'Edición completa + miniatura',
         'Corte, legendas animadas, motion e cor': 'Corte, subtítulos animados, motion y color',
-        'Edição completa, motion e thumbnail': 'Edición completa, motion y miniatura'
+        'Edição completa, motion e thumbnail': 'Edición completa, motion y miniatura',
+        'Gancho, legendas e CTA': 'Gancho, subtítulos y CTA',
+        'Gancho, antes e depois e CTA': 'Gancho, antes y después y CTA',
+        'Gancho com dado, motion e CTA': 'Gancho con dato, motion y CTA',
+        'Motion, narração e música': 'Motion, narración y música',
+        'Motion estilo anúncio de SaaS + cena com IA': 'Motion estilo anuncio de SaaS + escena con IA'
       },
       packs: { 'cortes de podcast': 'cortes de podcast', 'Reels mensais': 'Reels mensuales', 'edição de YouTube': 'edición de YouTube', 'edição com IA': 'edición con IA' }
     }
