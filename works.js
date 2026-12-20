@@ -34,6 +34,11 @@ window.WORKS = [
     client: "Cliente do nicho de estética", role: "Motion, narração e música", dur: "44s",
     title: "Vídeo promo de site: escola de profissões de beleza" },
 
+  /* ---------- CINEMA & SOUND DESIGN ---------- */
+  { platform: "file", id: "curta-blender", src: "video/curta-blender.mp4", thumb: "img/curta-blender.webp", format: "h", cat: "cine",
+    role: "Sound design", dur: "51s",
+    title: "Curta 3D: Blender + Higgsfield" },
+
   /* ---------- EDIÇÃO COM IA ---------- */
   { platform: "file", id: "ia-cena-rio", src: "video/ia-cena-rio.mp4", thumb: "img/ia-cena-rio.webp", format: "v", cat: "ia", ai: true,
     title: "Cena cinematográfica gerada com IA" },
