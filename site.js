@@ -1,5 +1,5 @@
 (function () {
-  const ROOT = '../';
+  const ROOT = '';
   const WA = 'https://wa.me/5548999104274?text=';
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const isMobile = () => window.matchMedia('(max-width: 820px)').matches;

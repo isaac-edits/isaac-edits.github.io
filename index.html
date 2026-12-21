@@ -1,314 +1,190 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>isaacEdits · Editor de vídeo, color grading e motion</title>
-<meta name="description" content="Portfólio de Isaac David: edição de vídeo, color grading, motion graphics e edição com IA para marcas e criadores.">
-<meta property="og:title" content="isaacEdits · Editor de vídeo">
-<meta property="og:description" content="Edição, color grading e motion graphics para marcas e criadores.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio Isaac · Social media e editor de vídeo</title>
+<meta name="description" content="Social media e editor de vídeo há 6 anos com clientes: cortes de podcast, Reels, YouTube, anúncios para estética, motion e edição com IA. Entrega em 24 a 48h.">
+<meta property="og:title" content="Portfólio Isaac · Social media e editor de vídeo">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://isaac-edits.github.io/">
-<meta property="og:image" content="https://isaac-edits.github.io/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Portfólio Isaac">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:description" content="Social media, editor de vídeo e creator. Vídeos que prendem nos 3 primeiros segundos, para todos os nichos.">
+<meta property="og:image" content="https://isaac-edits.github.io/og.jpg?v=2">
 <meta name="theme-color" content="#05070f">
-<link rel="preload" href="fonts/sora-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="img/isaac-hero.webp">
+<link rel="stylesheet" href="site.css?v=4">
 </head>
 <body>
-<div class="bg"></div>
+<div class="intro" aria-hidden="true"><div class="shade"></div><div class="ph"></div></div>
 
 <header class="nav">
-  <a href="#topo" class="brand"><img class="brand-mark" src="img/isaac.webp" alt="Isaac David" width="34" height="34"><span>isaac<b>Edits</b></span></a>
-  <nav class="nav-links" id="navLinks">
-    <a href="#showreel" data-i18n="nav.reel">Showreel</a>
-    <a href="#trabalhos" data-i18n="nav.works">Trabalhos</a>
-    <a href="#beleza" data-i18n="nav.beauty">Nicho beleza</a>
-    <a href="#ia" data-i18n="nav.ai">Edição com IA</a>
-    <a href="#servicos" data-i18n="nav.services">Serviços</a>
-    <a href="#sobre" data-i18n="nav.about">Sobre</a>
-    <button class="lang-btn" id="langBtn" type="button" aria-label="Mudar idioma">ES</button>
-    <a class="btn btn-primary wa-link" href="https://wa.me/5548999104274?text=Oi%20Isaac!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" data-i18n="nav.cta">Vamos conversar</a>
+  <a class="logo" href="#topo">portfólio<b>Isaac</b></a>
+  <nav class="nav-links">
+    <a href="#trabalhos">Trabalhos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#social">Social media</a>
+    <a href="#trajetoria">Trajetória</a>
+    <a href="#contato">Contato</a>
   </nav>
-  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  <a class="btn btn-pill" data-wa>Vamos conversar</a>
+  <button class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
 </header>
 
-<main id="topo">
-  <section class="hero" id="hero">
-    <div class="hero-media" id="heroMedia" aria-hidden="true">
-      <video id="heroVideo" muted loop playsinline preload="auto"></video>
-      <div class="hero-shade"></div>
-    </div>
-
-    <div class="hero-inner">
-      <span class="eyebrow intro" style="--d:.2s" data-i18n="hero.eyebrow">Editor de vídeo</span>
-      <div class="title-row">
-        <h1 id="heroTitle" aria-label="isaacEdits"><span class="w1">isaac</span><span class="w2">Edits</span></h1>
-      </div>
-      <p class="lead intro" style="--d:1.5s" data-i18n="hero.lead">Edição, <b>color grading</b> e <b>motion graphics</b> que prendem a atenção nos primeiros 3 segundos — para marcas e criadores.</p>
-      <p class="hero-tool intro" style="--d:1.65s" data-i18n="hero.tool">Edição e cor no <b>DaVinci Resolve</b></p>
-      <div class="hero-cta intro" style="--d:1.8s">
-        <button type="button" class="btn btn-primary" data-reel data-i18n="hero.cta0">▶ Assistir showreel</button>
-        <a href="#destaques" class="btn btn-ghost" data-i18n="hero.cta1">Ver trabalhos</a>
-        <a href="#contato" class="btn btn-ghost" data-i18n="hero.cta2">Contato</a>
-      </div>
-    </div>
-    <a href="#showreel" class="scroll-hint intro" style="--d:2.2s" aria-label="Rolar">↓</a>
-  </section>
-
-  <section id="showreel">
-    <div class="wrap">
-      <div class="ia-head reveal">
-        <div>
-          <span class="eyebrow" data-i18n="sr.eyebrow">Showreel 2026</span>
-          <h2 data-i18n="sr.title">Meu trabalho em <em>47 segundos</em></h2>
-          <p data-i18n="sr.text">Produção, edição, cinema, motion e resultados reais de clientes, num vídeo só.</p>
-          <div class="tools tools-blue"><span>DaVinci Resolve</span><span data-i18n="sr.tag2">Edição + color grading</span></div>
-        </div>
-      </div>
-      <div class="reel-player reveal" id="reelPlayer">
-        <video id="reelVideo" src="video/showreel-2026.mp4" poster="video/showreel-poster.jpg" preload="none" playsinline></video>
-        <button type="button" class="reel-play" id="reelPlay" aria-label="Assistir showreel"><span class="reel-ico">▶</span><b data-i18n="sr.play">Assistir com som</b></button>
-      </div>
-      <div class="reel-cta reveal">
-        <a class="btn btn-primary wa-link" href="https://wa.me/5548999104274?text=Oi%20Isaac!%20Vi%20seu%20showreel%20e%20quero%20um%20v%C3%ADdeo%20assim." target="_blank" rel="noopener" data-i18n="sr.cta">Quero um vídeo assim</a>
-      </div>
-    </div>
-  </section>
-
-  <div class="stats reveal" id="numeros">
-    <div class="stat"><strong>1,5 mi</strong><span data-i18n="st.1">views num vídeo editado para cliente</span></div>
-    <div class="stat"><strong>34 mil</strong><span data-i18n="st.2">views num corte para cliente</span></div>
-    <div class="stat"><strong>32 mil</strong><span data-i18n="st.3">views num Short autoral</span></div>
-    <div class="stat"><strong>+50</strong><span data-i18n="st.4">vídeos publicados</span></div>
+<main>
+<section class="hero" id="topo">
+  <div class="hero-top">
+    <div><span class="kicker">Social media · Editor de vídeo · Creator</span>Todos os nichos · 6 anos com clientes</div>
+    <div class="status"><i></i>Disponível para novos projetos</div>
   </div>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Edição para Reels &amp; Shorts</span><span>DaVinci Resolve</span><span>Color Grading</span><span>Motion Graphics</span><span>Edição com IA</span><span>Cortes de Podcast</span><span>Storytelling</span><span>Vídeos para Marcas</span>
-      <span>Edição para Reels &amp; Shorts</span><span>DaVinci Resolve</span><span>Color Grading</span><span>Motion Graphics</span><span>Edição com IA</span><span>Cortes de Podcast</span><span>Storytelling</span><span>Vídeos para Marcas</span>
+  <div class="word" aria-hidden="true"><span>E</span><span style="transition-delay:.06s">D</span><span style="transition-delay:.12s">I</span><span style="transition-delay:.18s">T</span><span style="transition-delay:.24s">O</span><span style="transition-delay:.3s">R</span></div>
+  <div class="figure"><div class="inner"><img src="img/isaac-hero.webp" alt="Isaac David, editor de vídeo" width="1100" height="1546"></div></div>
+  <div class="hero-left">
+    <div class="hi fade-up d1">Olá, eu sou</div>
+    <h1 class="display fade-up d2">Isaac.</h1>
+    <p class="fade-up d3">Edito vídeos que prendem nos 3 primeiros segundos. Também já fui social media de um podcast de marketing.</p>
+    <div class="ctas fade-up d4">
+      <a class="btn btn-blue" href="#trabalhos">Ver trabalhos</a>
+      <a class="btn btn-ghost" href="#" data-work="file:video/apresentacao.mp4:v:0"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Me conheça</a>
     </div>
   </div>
+  <div class="stats">
+    <div class="stat fade-up d2"><b data-to="1.5" data-suf=" mi">1,5 mi</b><span>views num vídeo editado</span></div>
+    <div class="stat fade-up d3"><b data-to="50" data-pre="+">+50</b><span>vídeos publicados</span></div>
+    <div class="stat fade-up d4"><b><span data-to="24">24</span>-<span data-to="48">48</span>h</b><span>entrega de vídeos curtos</span></div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
 
-  <section id="destaques">
-    <div class="wrap">
-      <div class="ia-head reveal">
-        <div>
-          <span class="eyebrow" data-i18n="ft.eyebrow">Destaques</span>
-          <h2 data-i18n="ft.title">Os mais <em>assistidos</em></h2>
-          <p data-i18n="ft.text">Seis trabalhos que resumem o que eu faço: vídeo para cliente com mais de 1 milhão de views, cortes que passaram de 30 mil e cinema autoral.</p>
-        </div>
-        <div class="strip-nav">
-          <button class="nav-arrow" data-strip="featStrip" data-dir="-1" aria-label="Anterior">←</button>
-          <button class="nav-arrow" data-strip="featStrip" data-dir="1" aria-label="Próximo">→</button>
-        </div>
-      </div>
-      <div class="strip strip-feat" id="featStrip" tabindex="0" aria-label="Destaques"></div>
+
+
+<section class="block" id="trabalhos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">01 / Trabalhos selecionados</span><h2 class="display reveal">Um editor, todos os nichos.</h2></div>
+      <a class="link-more" id="moreLink" href="trabalhos.html">Ver todos os trabalhos →</a>
     </div>
-  </section>
-
-  <section id="case">
-    <div class="wrap">
-      <div class="ia-head reveal">
-        <div>
-          <span class="eyebrow" data-i18n="cs.eyebrow">Estudo de caso</span>
-          <h2 data-i18n="cs.title">Ads Cast: do estúdio cru <em>ao episódio no ar</em></h2>
-          <p data-i18n="cs.text">Um podcast de marketing que precisava de identidade visual e de episódios prontos para publicar. Cuidei da iluminação do estúdio, da edição completa e dos cortes.</p>
-        </div>
-      </div>
-      <div class="case-grid">
-        <div class="case-media reveal">
-          <video src="video/case-adscast.mp4" poster="video/case-adscast-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
-          <div class="case-ba">
-            <figure><img src="img/case-antes.webp" alt="Estúdio antes da iluminação" loading="lazy" width="800" height="450"><figcaption data-i18n="cs.before">Antes</figcaption></figure>
-            <figure><img src="img/case-depois.webp" alt="Estúdio com a iluminação pronta" loading="lazy" width="800" height="450"><figcaption class="after" data-i18n="cs.after">Depois</figcaption></figure>
-          </div>
-        </div>
-        <div class="case-body reveal">
-          <ol class="case-steps">
-            <li><b data-i18n="cs.s1t">Iluminação</b><span data-i18n="cs.s1p">Troquei a luz branca chapada por um clima roxo e azul, com profundidade e a cara da marca.</span></li>
-            <li><b data-i18n="cs.s2t">Edição completa</b><span data-i18n="cs.s2p">Episódios longos editados do bruto ao final: cortes, ritmo, cor e thumbnail.</span></li>
-            <li><b data-i18n="cs.s3t">Cortes</b><span data-i18n="cs.s3p">Trechos curtos do episódio prontos para Reels e Shorts.</span></li>
-          </ol>
-          <div class="case-stats">
-            <div><strong>12,7 mil</strong><span data-i18n="cs.r1">views em um episódio</span></div>
-            <div><strong>29,7 mil</strong><span data-i18n="cs.r2">views somadas em 4 episódios</span></div>
-          </div>
-          <div class="case-cta">
-            <button type="button" class="btn btn-ghost" data-work="yt:1o_Bca6Zk3M:h:0" data-i18n="cs.watch">▶ Ver episódio</button>
-            <a class="btn btn-primary wa-link" href="https://wa.me/5548999104274?text=Oi%20Isaac!%20Vi%20o%20case%20do%20Ads%20Cast%20e%20quero%20algo%20assim%20para%20o%20meu%20podcast." target="_blank" rel="noopener" data-i18n="cs.cta">Quero isso no meu podcast</a>
-          </div>
-        </div>
-      </div>
+    <div class="tabs" id="homeTabs"></div>
+    <div class="split" id="homeWorks">
+      <div class="col-v"><div class="col-head"><i></i>Vertical · Reels e Shorts</div><div class="list"></div></div>
+      <div class="col-h"><div class="col-head"><i></i>Horizontal · YouTube e cinema</div><div class="list"></div></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="beleza">
-    <div class="wrap">
-      <div class="ia-head reveal">
-        <div>
-          <span class="eyebrow" data-i18n="bz.eyebrow">Nicho</span>
-          <h2 data-i18n="bz.title">Criativos para o nicho de <em>beleza</em></h2>
-          <p data-i18n="bz.text">Anúncios e vídeos para profissionais e marcas de estética: gancho forte nos primeiros segundos, antes e depois, legendas e chamada para a ação, pensados para tráfego pago.</p>
-          <div class="tools"><span data-i18n="bz.t1">Ganchos</span><span data-i18n="bz.t2">Antes e depois</span><span data-i18n="bz.t3">Legendas</span><span data-i18n="bz.t4">CTA para anúncio</span></div>
-        </div>
-        <div class="strip-nav">
-          <button class="nav-arrow" data-strip="beautyStrip" data-dir="-1" aria-label="Anterior">←</button>
-          <button class="nav-arrow" data-strip="beautyStrip" data-dir="1" aria-label="Próximo">→</button>
-        </div>
+<section class="block about" id="sobre">
+  <div class="wrap">
+    <span class="kicker">02 / Por trás do corte</span>
+    <h2 class="display reveal" style="font-size:clamp(44px,6vw,86px);margin-top:12px"><span class="line">Mais que cortar.</span><span class="line">Contar histórias <em>que prendem.</em></span></h2>
+    <div class="about-grid">
+      <div class="about-photo rise"><img src="img/isaac-setup.webp" alt="Isaac editando no setup" loading="lazy"></div>
+      <div class="about-text rise">
+        <p>Edito desde pequeno e tenho clientes há 6 anos. Já editei para uma escola de edição com vídeo de 1,5 milhão de views, podcast de marketing, implementador de CRM e clínicas de estética. Do bruto ao vídeo pronto para postar.</p>
+        <p>Também trabalho como social media: penso o conteúdo junto com a edição, do visual da marca aos cortes prontos para cada rede.</p>
+        <ol class="steps">
+          <li><b>01</b><div><strong>Briefing</strong><span>objetivo, público e referências</span></div></li>
+          <li><b>02</b><div><strong>Roteiro do corte</strong><span>gancho e storytelling</span></div></li>
+          <li><b>03</b><div><strong>Edição</strong><span>ritmo, legendas e motion</span></div></li>
+          <li><b>04</b><div><strong>Cor &amp; som</strong><span>color grading e sound design</span></div></li>
+          <li><b>05</b><div><strong>Entrega</strong><span>24 a 48h, com ajustes inclusos</span></div></li>
+        </ol>
       </div>
-      <div class="strip" id="beautyStrip" tabindex="0" aria-label="Criativos para o nicho de beleza"></div>
+      <div class="quote rise"><span class="q">“</span><p>Vídeo bom é o que ninguém consegue pular.</p><small>— Isaac David</small></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="ia">
-    <div class="wrap">
-      <div class="ia-head reveal">
-        <div>
-          <span class="eyebrow" data-i18n="ia.eyebrow">Especialidade</span>
-          <h2 data-i18n="ia.title">Edição com <em>IA</em></h2>
-          <p data-i18n="ia.text">De uma gravação simples a uma produção com cara de estúdio. Uso inteligência artificial para criar cenas, recriar referências e animar, sem deixar o vídeo com "cara de IA".</p>
-          <div class="tools"><span>DaVinci Resolve</span><span>CapCut</span><span>Higgsfield</span><span>Claude</span></div>
+<section class="block" id="social">
+  <div class="wrap">
+    <span class="kicker">03 / Social media + edição</span>
+    <h2 class="display reveal" style="font-size:clamp(44px,6vw,86px);margin-top:12px">Do estúdio cru<br>ao conteúdo <em>no ar.</em></h2>
+    <p class="case-lead rise">Um podcast de marketing que precisava de identidade visual e de episódios prontos para publicar. Cuidei da iluminação do estúdio, da edição completa e dos cortes para as redes.</p>
+    <div class="case-grid">
+      <div class="rise">
+        <div class="case-media">
+        <div class="case-video" data-work="file:video/estudio-ads-cast.mp4:h:0">
+          <img src="img/estudio-capa.webp" alt="Sala de reunião que virou estúdio" loading="lazy">
+          <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
         </div>
-        <div class="strip-nav">
-          <button class="nav-arrow" data-strip="aiStrip" data-dir="-1" aria-label="Anterior">←</button>
-          <button class="nav-arrow" data-strip="aiStrip" data-dir="1" aria-label="Próximo">→</button>
+        <div class="ba">
+          <figure><img src="img/case-antes.webp" alt="Estúdio antes da iluminação" loading="lazy"><figcaption>ANTES</figcaption></figure>
+          <figure><img src="img/case-depois.webp" alt="Estúdio com a iluminação pronta" loading="lazy"><figcaption class="after">DEPOIS</figcaption></figure>
         </div>
-      </div>
-      <div class="strip" id="aiStrip" tabindex="0" aria-label="Edições com IA"></div>
-    </div>
-  </section>
-
-  <section id="trabalhos">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2 data-i18n="w.title">Trabalhos</h2>
-        <p data-i18n="w.sub">Clique em qualquer vídeo para assistir.</p>
-      </div>
-
-      <div class="clients reveal">
-        <span class="clients-label" data-i18n="w.clients">Clientes</span>
-        <div class="clients-list" id="clients"></div>
-      </div>
-
-      <div class="filters" id="filters"></div>
-
-      <div class="row" id="rowH">
-        <div class="row-head">
-          <span class="fmt fmt-h" aria-hidden="true"></span>
-          <div><h3>Horizontal <em>16:9</em></h3><p data-i18n="w.hsub">Podcasts, episódios completos e vídeos cinematográficos</p></div>
-          <span class="count" id="countH"></span>
-        </div>
-        <div class="grid grid-h" id="gridH"></div>
-        <div class="show-more"><button class="btn btn-ghost" id="moreH">Ver mais horizontais</button></div>
-      </div>
-
-      <div class="row" id="rowV">
-        <div class="row-head">
-          <span class="fmt fmt-v" aria-hidden="true"></span>
-          <div><h3>Vertical <em>9:16</em></h3><p data-i18n="w.vsub">Reels, Shorts, TikTok e cortes de podcast</p></div>
-          <span class="count" id="countV"></span>
-        </div>
-        <div class="grid grid-v" id="gridV"></div>
-        <div class="show-more"><button class="btn btn-ghost" id="moreV">Ver mais verticais</button></div>
-      </div>
-      <p class="more reveal" data-i18n="w.more">Mais vídeos no <a href="https://www.instagram.com/isaacmaker_/" target="_blank" rel="noopener">Instagram</a> e no <a href="https://www.youtube.com/@midia_grapichs" target="_blank" rel="noopener">YouTube</a>.</p>
-    </div>
-  </section>
-
-  <section id="sobre">
-    <div class="wrap about">
-      <div class="portrait-card reveal"><img src="img/isaac-retrato.webp" alt="Isaac David" width="640" height="800" loading="lazy"><span class="portrait-tag">Isaac David · Editor de vídeo</span></div>
-      <div class="about-card reveal">
-        <h2 data-i18n="ab.title">Oi, eu sou o <em>Isaac David</em>.</h2>
-        <p data-i18n="ab.p1">Sou editor de vídeo e também faço captação. Crio conteúdo para empresas e marcas pessoais: da captação à edição final, com cor de cinema e movimento que segura quem está rolando o feed.</p>
-        <p data-i18n="ab.p2">Edito no DaVinci Resolve, da montagem ao color grading. Trabalho com edição para Reels, Shorts e TikTok, cortes de podcast, color grading e motion graphics, e uso inteligência artificial para entregar mais rápido sem perder qualidade.</p>
-        <div class="hero-cta" style="justify-content:flex-start;margin-top:26px">
-          <a href="#servicos" class="btn btn-primary" data-i18n="ab.cta">Fazer um orçamento</a>
         </div>
       </div>
-      <div class="skills">
-        <div class="skill reveal"><div class="ico">✂️</div><h3 data-i18n="sk.1t">Edição &amp; cortes</h3><p data-i18n="sk.1p">Ritmo, ganchos e retenção para vídeos curtos e longos.</p></div>
-        <div class="skill reveal"><div class="ico">🎨</div><h3>Color grading</h3><p data-i18n="sk.2p">No DaVinci Resolve, de S-Log ao look final: cor de cinema até em vídeo de celular.</p></div>
-        <div class="skill reveal"><div class="ico">✦</div><h3>Motion graphics</h3><p data-i18n="sk.3p">Texto cinético, animações e elementos que explicam e prendem.</p></div>
-        <div class="skill reveal"><div class="ico">⚡</div><h3 data-i18n="sk.4t">Edição com IA</h3><p data-i18n="sk.4p">Fluxos com IA para criar cenas, efeitos e versões em menos tempo.</p></div>
+      <div class="rise">
+        <ol class="case-steps">
+          <li><b>01</b><div><strong>Iluminação</strong><span>Troquei a luz branca chapada por um clima roxo e azul, com profundidade e a cara da marca.</span></div></li>
+          <li><b>02</b><div><strong>Edição completa</strong><span>Episódios longos editados do bruto ao final: cortes, ritmo, cor e thumbnail.</span></div></li>
+          <li><b>03</b><div><strong>Cortes para as redes</strong><span>Trechos curtos de cada episódio prontos para Reels e Shorts.</span></div></li>
+        </ol>
+        <div class="case-stats">
+          <div><b>28 min</b><span>episódio completo editado · Ads Cast #154</span></div>
+        </div>
+        <div class="case-ctas">
+          <a class="btn btn-blue" data-wa="Oi Isaac! Vi o seu trabalho de social media e edição e quero algo assim para a minha marca.">Quero isso para a minha marca</a>
+          <a class="btn btn-ghost" href="#" data-work="yt:BhHEkb77h1U:h:0"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Ver episódio completo</a>
+        </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="servicos">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2 data-i18n="sv.title">Como funciona</h2>
-        <p data-i18n="sv.sub">Simples, rápido e direto pelo WhatsApp.</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><span class="step-n">1</span><h3 data-i18n="sv.1t">Briefing</h3><p data-i18n="sv.1p">Você me manda o material e o objetivo: público, estilo e referências.</p></div>
-        <div class="step reveal"><span class="step-n">2</span><h3 data-i18n="sv.2t">Edição</h3><p data-i18n="sv.2p">Eu cuido do corte, das legendas, da cor e do motion, e uso IA quando faz sentido.</p></div>
-        <div class="step reveal"><span class="step-n">3</span><h3 data-i18n="sv.3t">Entrega</h3><p data-i18n="sv.3p">Vídeos curtos em <b>24 a 48 horas</b>. Você revisa e a gente ajusta o que precisar.</p></div>
-      </div>
-      <div class="packs">
-        <div class="pack reveal"><div class="ico">✂️</div><h3 data-i18n="pk.1t">Cortes de podcast</h3><p data-i18n="pk.1p">Cortes verticais com gancho forte, legendas animadas, motion e cor. Do episódio bruto a vários Reels prontos para postar.</p><a class="btn btn-ghost wa-link" data-pack="cortes de podcast" href="https://wa.me/5548999104274?text=Oi%20Isaac%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20de%20cortes%20de%20podcast." target="_blank" rel="noopener" data-i18n="pk.cta">Pedir orçamento</a></div>
-        <div class="pack reveal"><div class="ico">📅</div><h3 data-i18n="pk.2t">Reels mensais</h3><p data-i18n="pk.2p">Pacote de vídeos por mês para a sua marca, com identidade visual consistente e ritmo de postagem garantido.</p><a class="btn btn-ghost wa-link" data-pack="Reels mensais" href="https://wa.me/5548999104274?text=Oi%20Isaac%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20de%20Reels%20mensais." target="_blank" rel="noopener" data-i18n="pk.cta">Pedir orçamento</a></div>
-        <div class="pack reveal"><div class="ico">▶️</div><h3 data-i18n="pk.3t">Edição de YouTube</h3><p data-i18n="pk.3p">Episódios e vídeos longos editados por completo, com motion, cor e thumbnail.</p><a class="btn btn-ghost wa-link" data-pack="edição de YouTube" href="https://wa.me/5548999104274?text=Oi%20Isaac%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20de%20edi%C3%A7%C3%A3o%20de%20YouTube." target="_blank" rel="noopener" data-i18n="pk.cta">Pedir orçamento</a></div>
-        <div class="pack reveal"><div class="ico">⚡</div><h3 data-i18n="pk.4t">Edição com IA</h3><p data-i18n="pk.4p">Cenas, efeitos e versões criadas com CapCut, Higgsfield e Claude, sem cara de IA.</p><a class="btn btn-ghost wa-link" data-pack="edição com IA" href="https://wa.me/5548999104274?text=Oi%20Isaac%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20de%20edi%C3%A7%C3%A3o%20com%20IA." target="_blank" rel="noopener" data-i18n="pk.cta">Pedir orçamento</a></div>
+<section class="block" id="trajetoria">
+  <div class="wrap">
+    <span class="kicker">04 / Trajetória</span>
+    <h2 class="display reveal" style="font-size:clamp(44px,6vw,86px);margin-top:12px">6 anos editando. Sempre no ar.</h2>
+    <div class="journey-grid">
+      <ul class="rows rise">
+        <li><span class="when">Hoje</span><div><strong>Editor freelancer · todos os nichos</strong><span>Beleza, marcas, podcasts, YouTube e IA</span></div></li>
+        <li><span class="when rec">Recorrente</span><div><strong>Clínicas de estética</strong><span>Anúncios com gancho, antes e depois e CTA</span></div></li>
+        <li><span class="when rec">Recorrente</span><div><strong>Implementador de CRM</strong><span>Cortes de podcast, legendas animadas, motion e cor</span></div></li>
+        <li><span class="when rec">Recorrente</span><div><strong>Podcast de marketing</strong><span>Episódios completos e thumbnails</span></div></li>
+        <li><span class="when first">1º cliente</span><div><strong>Escola de edição no YouTube</strong><span>Edição completa, motion e thumbnail · vídeo com 1,5 mi de views</span></div></li>
+      </ul>
+      <div class="onair rise">
+        <h3 class="display">No ar<br><em>agora.</em></h3>
+        <ul>
+          <li><a data-wa="Oi Isaac! Vi seu portfólio e quero um orçamento de Reels mensais."><span><i>01</i>Reels mensais</span>→</a></li>
+          <li><a data-wa="Oi Isaac! Vi seu portfólio e quero um orçamento de cortes de podcast."><span><i>02</i>Cortes de podcast</span>→</a></li>
+          <li><a data-wa="Oi Isaac! Vi seu portfólio e quero um orçamento de edição de YouTube."><span><i>03</i>Edição de YouTube</span>→</a></li>
+          <li><a data-wa="Oi Isaac! Vi seu portfólio e quero um orçamento de edição com IA."><span><i>04</i>Edição com IA</span>→</a></li>
+        </ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="contato">
-    <div class="wrap">
-      <h2 class="reveal" data-i18n="ct.title"><span>Vamos criar</span><br>juntos<em>.</em></h2>
-      <p class="reveal" data-i18n="ct.sub">Me conta sobre o seu projeto. Respondo rápido pelo WhatsApp ou por email.</p>
-      <div class="contact-row reveal">
-        <a class="btn btn-primary wa-link" href="https://wa.me/5548999104274?text=Oi%20Isaac!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
-          WhatsApp
-        </a>
-        <a class="btn btn-ghost" href="mailto:dc2104741@gmail.com?subject=Projeto%20de%20v%C3%ADdeo">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-          <span data-i18n="ct.mail">Enviar email</span>
-        </a>
-        <button class="btn btn-ghost copy-mail" id="copyMail" data-mail="dc2104741@gmail.com">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
-          dc2104741@gmail.com
-        </button>
-      </div>
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Social media</span><span>Podcast</span><span>Beleza &amp; estética</span><span>Marcas</span><span>YouTube</span><span>Edição com IA</span><span>Cinema</span><span>Sound design</span><span>Motion</span>
+  <span>Social media</span><span>Podcast</span><span>Beleza &amp; estética</span><span>Marcas</span><span>YouTube</span><span>Edição com IA</span><span>Cinema</span><span>Sound design</span><span>Motion</span>
+</div></div>
+
+<section class="block contact" id="contato">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="kicker">05 / Seu próximo vídeo</span>
+      <h2 class="display reveal" style="margin-top:12px">Me manda o bruto.<br>Eu devolvo o <em>viral.</em></h2>
+      <p>Respondo rápido pelo WhatsApp. Orçamento sem compromisso.</p>
+      <a class="btn btn-blue" data-wa>Começar um projeto</a>
     </div>
-  </section>
+    <ul class="channels rise">
+      <li><a data-wa><div><small>WhatsApp</small><b>(48) 99910-4274</b></div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li>
+      <li><a href="mailto:dc2104741@gmail.com?subject=Projeto%20de%20v%C3%ADdeo"><div><small>E-mail</small><b>dc2104741@gmail.com</b></div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li>
+      <li><a href="https://ig.me/m/isaac__editor" target="_blank" rel="noopener"><div><small>Instagram · Direct</small><b>@isaac__editor</b></div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li>
+    </ul>
+  </div>
+</section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a href="#topo" class="brand"><img class="brand-mark" src="img/isaac.webp" alt="Isaac David" width="34" height="34"><span>isaac<b>Edits</b></span></a>
-        <small data-i18n="hero.eyebrow">Editor de vídeo</small>
-      </div>
-      <nav><a href="#topo" data-i18n="ft.home">Início</a><a href="#trabalhos" data-i18n="nav.works">Trabalhos</a><a href="#servicos" data-i18n="nav.services">Serviços</a><a href="#contato" data-i18n="ft.contact">Contato</a></nav>
-      <div class="socials">
-        <a href="https://www.instagram.com/isaacmaker_/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-        <a href="https://www.youtube.com/@midia_grapichs" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
-        <a href="https://wa.me/5548999104274" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8z"/></svg></a>
-      </div>
-    </div>
-    <p class="copyright">© <span id="year"></span> isaacEdits · Isaac David. <span data-i18n="ft.rights">Todos os direitos reservados.</span></p>
-  </div>
-</footer>
+<footer><div class="wrap"><span>Portfólio Isaac · © <span id="year">2026</span> Isaac David</span><span>Feito no corte, frame a frame.</span></div></footer>
 
-<div class="modal" id="modal" role="dialog" aria-modal="true">
-  <button class="modal-close" id="modalClose" aria-label="Fechar">×</button>
-  <div class="modal-box" id="modalBox"></div>
-</div>
-<div class="toast" id="toast" data-i18n="ct.copied">Email copiado!</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose" aria-label="Fechar">×</button><div class="modal-box" id="modalBox"></div></div>
 
 <script src="works.js?v=7"></script>
-<script src="i18n.js?v=7"></script>
-<script src="script.js?v=7"></script>
+<script src="site.js?v=3"></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-# isaacEdits
+# Portfólio Isaac
 
 Portfólio de **Isaac David**: edição de vídeo, color grading, motion graphics e edição com IA.
 
