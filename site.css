@@ -152,6 +152,12 @@ section.block{padding:clamp(80px,11vw,140px) 0}
 .about-grid{display:grid;grid-template-columns:minmax(260px,400px) 1fr minmax(280px,420px);gap:48px;margin-top:48px;align-items:start}
 .about-photo{border-radius:18px;overflow:hidden;border:1px solid var(--line);position:relative}
 .about-photo img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.bts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:64px auto 0;max-width:960px}
+.bts figure{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);margin:0}
+.bts img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.bts figure:hover img{transform:scale(1.03)}
+.bts figcaption{position:absolute;left:16px;bottom:16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(5,7,15,.62);backdrop-filter:blur(6px);padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.12)}
+@media (max-width:820px){.bts{gap:10px;margin-top:36px}.bts figcaption{left:10px;bottom:10px;font-size:10px;padding:6px 9px}}
 .about-text p{color:var(--muted);font-size:17.5px;margin-bottom:28px}
 .steps{list-style:none;display:grid;gap:18px}
 .steps li{display:grid;grid-template-columns:52px 1fr;align-items:baseline}
