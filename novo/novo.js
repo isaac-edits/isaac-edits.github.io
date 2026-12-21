@@ -56,7 +56,7 @@
   document.querySelectorAll('[data-to]').forEach(el => {
     const to = parseFloat(el.dataset.to), dec = (el.dataset.to.split('.')[1] || '').length;
     const pre = el.dataset.pre || '', suf = el.dataset.suf || '';
-    const t0 = performance.now() + 2000, D = 2800;
+    const t0 = performance.now() + 3000, D = 2800;
     const tick = now => {
       const p = Math.min(1, Math.max(0, (now - t0) / D)), e = 1 - Math.pow(1 - p, 4);
       el.textContent = pre + (to * e).toFixed(dec).replace('.', ',') + suf;
@@ -75,7 +75,7 @@
   /* ---------- works by niche ---------- */
   const NICHES = [
     ['all', 'Todos'], ['podcast', 'Podcast'], ['beleza', 'Beleza & estética'], ['youtube', 'YouTube'], ['marcas', 'Marcas'],
-    ['ia', 'Edição com IA'], ['motion', 'Motion'], ['cinema', 'Cinema & som']
+    ['ia', 'Edição com IA'], ['motion', 'Motion'], ['cinema', 'Sound design & cor']
   ];
   function label(w) {
     if (w.client === 'RBG Escuela') return 'Escola de edição';
@@ -96,6 +96,7 @@
     if (w.ai) return ['ia'];
     if (w.client === 'RBG Escuela') return ['youtube'];
     if (w.client === 'Ads Cast') return ['podcast', 'youtube'];
+    if (w.client === 'Fernando Quilici') return [];
     if (w.client === 'Cliente do nicho de estética' || w.beauty) return ['beleza'];
     if (w.client === 'Marcos Machado') return ['marcas'];
     if (w.cat === 'cine' || w.cat === 'color') return ['cinema'];
@@ -176,6 +177,9 @@
       colV.innerHTML = ''; colH.innerHTML = '';
       vs.forEach((w, i) => colV.appendChild(card(w, i + 1)));
       hs.forEach((w, i) => colH.appendChild(card(w, vs.length + i + 1)));
+      const stack = hs.length === 1 && vs.length >= 2;
+      root.classList.toggle('stack', stack);
+      root.style.setProperty('--n', Math.min(4, vs.length || 1));
       root.classList.toggle('only-v', !hs.length); root.classList.toggle('only-h', !vs.length);
       if (countEl) countEl.textContent = (vs.length + hs.length) + ' vídeos · ' + vs.length + ' verticais e ' + hs.length + ' horizontais';
       const more = document.getElementById('moreLink');
