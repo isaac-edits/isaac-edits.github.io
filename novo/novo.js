@@ -56,9 +56,9 @@
   document.querySelectorAll('[data-to]').forEach(el => {
     const to = parseFloat(el.dataset.to), dec = (el.dataset.to.split('.')[1] || '').length;
     const pre = el.dataset.pre || '', suf = el.dataset.suf || '';
-    const t0 = performance.now() + 1300, D = 1400;
+    const t0 = performance.now() + 2000, D = 2800;
     const tick = now => {
-      const p = Math.min(1, Math.max(0, (now - t0) / D)), e = 1 - Math.pow(1 - p, 3);
+      const p = Math.min(1, Math.max(0, (now - t0) / D)), e = 1 - Math.pow(1 - p, 4);
       el.textContent = pre + (to * e).toFixed(dec).replace('.', ',') + suf;
       if (p < 1) requestAnimationFrame(tick);
     };
@@ -74,26 +74,42 @@
 
   /* ---------- works by niche ---------- */
   const NICHES = [
-    ['all', 'Todos'], ['podcast', 'Podcast'], ['beleza', 'Beleza'], ['youtube', 'YouTube'], ['marcas', 'Marcas'],
-    ['ia', 'Edição com IA'], ['motion', 'Motion'], ['cinema', 'Cinema & som'], ['criador', 'Criador de conteúdo']
+    ['all', 'Todos'], ['podcast', 'Podcast'], ['beleza', 'Beleza & estética'], ['youtube', 'YouTube'], ['marcas', 'Marcas'],
+    ['ia', 'Edição com IA'], ['motion', 'Motion'], ['cinema', 'Cinema & som']
   ];
-  function niche(w) {
-    if (w.client === 'RBG Escuela') return ['youtube', 'Escola de edição'];
-    if (w.client === 'Fernando Quilici') return ['podcast', 'Implementador de CRM'];
-    if (w.client === 'Ads Cast') return ['podcast', 'Podcast de marketing'];
-    if (w.client === 'Cliente do nicho de estética' || w.beauty) return ['beleza', 'Clínica de estética'];
-    if (w.client === 'Marcos Machado') return ['marcas', 'Agência de marketing'];
-    if (w.ai) return ['ia', 'Edição com IA'];
-    if (w.id === 'curta-blender') return ['cinema', 'Curta 3D'];
-    if (w.cat === 'cine') return ['cinema', 'Cinematográfico'];
-    if (w.cat === 'color') return ['cinema', 'Color grading'];
-    if (w.cat === 'motion') return ['motion', 'Motion graphics'];
-    if (w.cat === 'podcast') return ['podcast', 'Podcast'];
-    return ['criador', 'Criador de conteúdo'];
+  function label(w) {
+    if (w.client === 'RBG Escuela') return 'Escola de edição';
+    if (w.client === 'Fernando Quilici') return 'Implementador de CRM';
+    if (w.client === 'Ads Cast') return 'Podcast de marketing';
+    if (w.client === 'Cliente do nicho de estética' || w.beauty) return 'Clínica de estética';
+    if (w.client === 'Marcos Machado') return 'Agência de marketing';
+    if (w.ai) return 'Edição com IA';
+    if (w.id === 'curta-blender') return 'Curta 3D';
+    if (w.cat === 'cine') return 'Cinematográfico';
+    if (w.cat === 'color') return 'Color grading';
+    if (w.cat === 'motion') return 'Motion graphics';
+    if (w.cat === 'podcast') return 'Podcast';
+    return 'Criador de conteúdo';
   }
+  function tabsOf(w) {
+    if (w.id === 'fernando-carro-ia') return ['ia', 'cinema'];
+    if (w.ai) return ['ia'];
+    if (w.client === 'RBG Escuela') return ['youtube'];
+    if (w.client === 'Ads Cast') return ['podcast', 'youtube'];
+    if (w.client === 'Cliente do nicho de estética' || w.beauty) return ['beleza'];
+    if (w.client === 'Marcos Machado') return ['marcas'];
+    if (w.cat === 'cine' || w.cat === 'color') return ['cinema'];
+    if (w.cat === 'motion') return ['motion'];
+    if (w.cat === 'podcast') return ['podcast'];
+    return ['criador'];
+  }
+  const isClient = w => !!(w.client || w.isClient);
+  const viewsNum = w => { if (!w.views) return 0; const m = w.views.replace(/\./g, '').match(/([\d,]+)\s*(mi|mil)?/i); if (!m) return 0; const n = parseFloat(m[1].replace(',', '.')); return n * (m[2] && m[2].toLowerCase() === 'mi' ? 1e6 : m[2] ? 1e3 : 1); };
   const ROLE = { podcast: 'Corte de podcast', color: 'Color grading', cine: 'Vídeo cinematográfico', motion: 'Motion graphics', ia: 'Edição com IA', conteudo: 'Edição de conteúdo' };
-  const FEATURED = ['B3BwATqMN3o', 'DewU3DBuoIR', 'beleza-criativo-2', '1o_Bca6Zk3M', '_GHW0Bibei8', 'curta-blender'];
-  const ALL = (window.WORKS || []).map(w => Object.assign({}, w, { n: niche(w) }));
+  const FEAT_V = ['DewU3DBuoIR', 'fernando-carro-ia', 'beleza-criativo-2', 'DhGcVTUJUq_'];
+  const FEAT_H = ['B3BwATqMN3o', '1o_Bca6Zk3M', 'beleza-promo-site', 'curta-blender'];
+  const ALL = (window.WORKS || []).map((w, i) => Object.assign({}, w, { label: label(w), tabs: tabsOf(w), order: i }));
+  const byClient = (a, b) => (isClient(b) - isClient(a)) || (viewsNum(b) - viewsNum(a)) || (a.order - b.order);
   const asset = p => (p && !/^https?:/.test(p) ? ROOT + p : p);
   function thumb(w) {
     if (w.thumb) return [asset(w.thumb), ''];
@@ -103,7 +119,7 @@
     return ['', ''];
   }
   const PLAY = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>';
-  function card(w, i) {
+  function card(w, n) {
     const [src, fb] = thumb(w);
     const el = document.createElement('article');
     el.className = 'work ' + (w.format === 'h' ? 'h' : 'v');
@@ -117,8 +133,8 @@
         ${w.dur ? `<span class="dur">${esc(w.dur)}</span>` : ''}
         <span class="play">${PLAY}</span>
       </div>
-      <div class="meta"><span class="num">${String(i + 1).padStart(2, '0')}</span>
-        <div><div class="niche">${esc(w.n[1])}</div><div class="role">${esc(role)}</div></div></div>`;
+      <div class="meta"><span class="num">${String(n).padStart(2, '0')}</span>
+        <div><div class="niche">${esc(w.label)}</div><div class="role">${esc(role)}</div></div></div>`;
     if (w.platform === 'file' && window.matchMedia('(hover: hover)').matches) {
       let v;
       el.addEventListener('mouseenter', () => {
@@ -130,39 +146,45 @@
     setTimeout(() => io.observe(el), 0);
     return el;
   }
-  function setupGrid(gridId, tabsId, mode) {
-    const grid = document.getElementById(gridId), tabs = document.getElementById(tabsId);
-    if (!grid || !tabs) return;
+  function setupGrid(rootId, tabsId, mode) {
+    const root = document.getElementById(rootId), tabs = document.getElementById(tabsId);
+    if (!root || !tabs) return;
+    const colV = root.querySelector('.col-v .list'), colH = root.querySelector('.col-h .list');
     const countEl = document.getElementById('count');
-    const present = new Set(ALL.map(w => w.n[0]));
+    const present = new Set(ALL.flatMap(w => w.tabs));
     const params = new URLSearchParams(location.search);
     let cur = params.get('nicho') && present.has(params.get('nicho')) ? params.get('nicho') : 'all';
-    NICHES.filter(([k]) => k === 'all' || present.has(k)).forEach(([k, label]) => {
+    NICHES.filter(([k]) => k === 'all' || present.has(k)).forEach(([k, txt]) => {
       const b = document.createElement('button');
-      b.className = 'tab' + (k === cur ? ' on' : ''); b.textContent = label; b.dataset.k = k;
+      b.className = 'tab' + (k === cur ? ' on' : ''); b.textContent = txt; b.dataset.k = k;
       b.onclick = () => { cur = k; tabs.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t === b)); draw(); };
       tabs.appendChild(b);
     });
     function draw() {
-      let list;
-      if (mode === 'home') {
-        list = cur === 'all'
-          ? FEATURED.map(id => ALL.find(w => w.id === id)).filter(Boolean)
-          : ALL.filter(w => w.n[0] === cur).sort((a, b) => (FEATURED.includes(b.id) - FEATURED.includes(a.id)) || (!!b.views - !!a.views)).slice(0, 6);
+      let vs, hs;
+      if (mode === 'home' && cur === 'all') {
+        vs = FEAT_V.map(id => ALL.find(w => w.id === id)).filter(Boolean);
+        hs = FEAT_H.map(id => ALL.find(w => w.id === id)).filter(Boolean);
       } else {
-        list = cur === 'all' ? ALL : ALL.filter(w => w.n[0] === cur);
+        const list = (cur === 'all' ? ALL : ALL.filter(w => w.tabs.includes(cur))).slice().sort(byClient);
+        vs = list.filter(w => w.format !== 'h'); hs = list.filter(w => w.format === 'h');
+        if (mode === 'home') {
+          const n = Math.min(vs.length, hs.length) >= 2 ? Math.min(4, vs.length, hs.length) : 4;
+          vs = vs.slice(0, n); hs = hs.slice(0, n);
+        }
       }
-      grid.innerHTML = '';
-      list.forEach((w, i) => grid.appendChild(card(w, i)));
-      if (!list.length) grid.innerHTML = '<p class="empty">Nenhum vídeo nesse nicho ainda.</p>';
-      if (countEl) countEl.textContent = list.length + (list.length === 1 ? ' vídeo' : ' vídeos');
+      colV.innerHTML = ''; colH.innerHTML = '';
+      vs.forEach((w, i) => colV.appendChild(card(w, i + 1)));
+      hs.forEach((w, i) => colH.appendChild(card(w, vs.length + i + 1)));
+      root.classList.toggle('only-v', !hs.length); root.classList.toggle('only-h', !vs.length);
+      if (countEl) countEl.textContent = (vs.length + hs.length) + ' vídeos · ' + vs.length + ' verticais e ' + hs.length + ' horizontais';
       const more = document.getElementById('moreLink');
       if (more) more.href = 'trabalhos.html' + (cur === 'all' ? '' : '?nicho=' + cur);
     }
     draw();
   }
-  setupGrid('homeGrid', 'homeTabs', 'home');
-  setupGrid('allGrid', 'allTabs', 'all');
+  setupGrid('homeWorks', 'homeTabs', 'home');
+  setupGrid('allWorks', 'allTabs', 'all');
 
   /* ---------- video modal ---------- */
   const modal = document.getElementById('modal'), box = document.getElementById('modalBox');
